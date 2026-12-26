@@ -136,5 +136,21 @@
     "2026_02_04": {
         "action": "close_all",
         "note": "入試期間"
+    },
+    "2027_01_17": {
+        "action": "close_all",
+        "note": "共通テスト期間(入試のため休業)"
+    },
+    "2027_02_01": {
+        "action": "close_all",
+        "note": "入試期間"
+    },
+    "2027_02_03": {
+        "action": "close_all",
+        "note": "入試期間"
+    },
+    "2027_02_04": {
+        "action": "close_all",
+        "note": "入試期間"
     }
 }
