@@ -1,0 +1,32 @@
+{
+    "missing_dates": [
+        {
+            "date": "2027_01_17",
+            "file": "data/2027_1.json"
+        }
+    ],
+    "schema_violations": [],
+    "consistency_errors": [],
+    "extraction_errors": [
+        {
+            "date": "2027_01_17",
+            "file": "errors/2027_01_17.json",
+            "pdf": "pdf/2027_1月営業案内Ver1.pdf"
+        },
+        {
+            "date": "2027_02_01",
+            "file": "errors/2027_02_01.json",
+            "pdf": "pdf/2027_1月営業案内Ver1.pdf"
+        },
+        {
+            "date": "2027_02_03",
+            "file": "errors/2027_02_03.json",
+            "pdf": "pdf/2027_1月営業案内Ver1.pdf"
+        },
+        {
+            "date": "2027_02_04",
+            "file": "errors/2027_02_04.json",
+            "pdf": "pdf/2027_1月営業案内Ver1.pdf"
+        }
+    ]
+}
